@@ -1,0 +1,42 @@
+# Binaries
+protocol_prod
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Go workspace
+vendor/
+
+# Circuit cache
+.cache/
+.backup/
+.benchmark_logs/
+.benchmarks/
+./scenarios/*
+
+# Circom runtime files
+circom/input.json
+circom/witness.wtns
+circom/proof.json
+circom/public.json
+circom/vkey.json
+circom/circom_data/*.json
+circom/circom_data/*.wtns
+circom/*
+
+# RISC Zero runtime files
+risc0/target/
+risc0/auction_scenario.json
+risc0/input.json
+risc0/risc0_receipt.json
+risc0/risc0_receipt.bin
+risc0/journal.json
+risc0/gnark_inputs.json
+
+# Temporary files
+*.tmp
+*.log

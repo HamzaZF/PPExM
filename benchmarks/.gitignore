@@ -1,0 +1,7 @@
+# Ignore all benchmark output files
+*.json
+*.png
+*.csv
+
+# Keep directory structure
+!.gitignore

@@ -1,0 +1,1127 @@
+{
+  "scenario_name": "Auction Round 140",
+  "description": "140 participant double auction",
+  "num_participants": 140,
+  "participants": [
+    {
+      "id": 0,
+      "role": 0,
+      "price": 76,
+      "quantity": 23,
+      "in_coin": 4849,
+      "in_energy": 136
+    },
+    {
+      "id": 1,
+      "role": 0,
+      "price": 70,
+      "quantity": 15,
+      "in_coin": 3478,
+      "in_energy": 83
+    },
+    {
+      "id": 2,
+      "role": 0,
+      "price": 74,
+      "quantity": 21,
+      "in_coin": 3714,
+      "in_energy": 85
+    },
+    {
+      "id": 3,
+      "role": 0,
+      "price": 74,
+      "quantity": 13,
+      "in_coin": 3058,
+      "in_energy": 176
+    },
+    {
+      "id": 4,
+      "role": 0,
+      "price": 70,
+      "quantity": 23,
+      "in_coin": 3857,
+      "in_energy": 126
+    },
+    {
+      "id": 5,
+      "role": 0,
+      "price": 71,
+      "quantity": 8,
+      "in_coin": 1868,
+      "in_energy": 90
+    },
+    {
+      "id": 6,
+      "role": 0,
+      "price": 69,
+      "quantity": 22,
+      "in_coin": 3563,
+      "in_energy": 111
+    },
+    {
+      "id": 7,
+      "role": 0,
+      "price": 63,
+      "quantity": 14,
+      "in_coin": 2389,
+      "in_energy": 159
+    },
+    {
+      "id": 8,
+      "role": 0,
+      "price": 68,
+      "quantity": 8,
+      "in_coin": 2395,
+      "in_energy": 118
+    },
+    {
+      "id": 9,
+      "role": 0,
+      "price": 59,
+      "quantity": 11,
+      "in_coin": 2789,
+      "in_energy": 88
+    },
+    {
+      "id": 10,
+      "role": 0,
+      "price": 74,
+      "quantity": 23,
+      "in_coin": 3924,
+      "in_energy": 118
+    },
+    {
+      "id": 11,
+      "role": 0,
+      "price": 68,
+      "quantity": 16,
+      "in_coin": 3279,
+      "in_energy": 157
+    },
+    {
+      "id": 12,
+      "role": 0,
+      "price": 77,
+      "quantity": 25,
+      "in_coin": 4352,
+      "in_energy": 95
+    },
+    {
+      "id": 13,
+      "role": 0,
+      "price": 75,
+      "quantity": 13,
+      "in_coin": 3250,
+      "in_energy": 109
+    },
+    {
+      "id": 14,
+      "role": 0,
+      "price": 77,
+      "quantity": 13,
+      "in_coin": 3408,
+      "in_energy": 172
+    },
+    {
+      "id": 15,
+      "role": 0,
+      "price": 78,
+      "quantity": 18,
+      "in_coin": 3938,
+      "in_energy": 86
+    },
+    {
+      "id": 16,
+      "role": 0,
+      "price": 63,
+      "quantity": 22,
+      "in_coin": 3660,
+      "in_energy": 155
+    },
+    {
+      "id": 17,
+      "role": 0,
+      "price": 66,
+      "quantity": 21,
+      "in_coin": 3993,
+      "in_energy": 128
+    },
+    {
+      "id": 18,
+      "role": 0,
+      "price": 71,
+      "quantity": 23,
+      "in_coin": 4096,
+      "in_energy": 166
+    },
+    {
+      "id": 19,
+      "role": 0,
+      "price": 60,
+      "quantity": 9,
+      "in_coin": 2448,
+      "in_energy": 125
+    },
+    {
+      "id": 20,
+      "role": 0,
+      "price": 65,
+      "quantity": 15,
+      "in_coin": 3101,
+      "in_energy": 155
+    },
+    {
+      "id": 21,
+      "role": 0,
+      "price": 70,
+      "quantity": 11,
+      "in_coin": 2353,
+      "in_energy": 115
+    },
+    {
+      "id": 22,
+      "role": 0,
+      "price": 71,
+      "quantity": 23,
+      "in_coin": 4315,
+      "in_energy": 174
+    },
+    {
+      "id": 23,
+      "role": 0,
+      "price": 67,
+      "quantity": 18,
+      "in_coin": 3743,
+      "in_energy": 130
+    },
+    {
+      "id": 24,
+      "role": 0,
+      "price": 69,
+      "quantity": 25,
+      "in_coin": 4548,
+      "in_energy": 123
+    },
+    {
+      "id": 25,
+      "role": 0,
+      "price": 75,
+      "quantity": 17,
+      "in_coin": 3716,
+      "in_energy": 125
+    },
+    {
+      "id": 26,
+      "role": 0,
+      "price": 78,
+      "quantity": 21,
+      "in_coin": 4439,
+      "in_energy": 141
+    },
+    {
+      "id": 27,
+      "role": 0,
+      "price": 64,
+      "quantity": 21,
+      "in_coin": 3366,
+      "in_energy": 172
+    },
+    {
+      "id": 28,
+      "role": 0,
+      "price": 73,
+      "quantity": 12,
+      "in_coin": 2851,
+      "in_energy": 119
+    },
+    {
+      "id": 29,
+      "role": 0,
+      "price": 78,
+      "quantity": 12,
+      "in_coin": 3148,
+      "in_energy": 122
+    },
+    {
+      "id": 30,
+      "role": 0,
+      "price": 69,
+      "quantity": 18,
+      "in_coin": 3074,
+      "in_energy": 162
+    },
+    {
+      "id": 31,
+      "role": 0,
+      "price": 70,
+      "quantity": 20,
+      "in_coin": 3938,
+      "in_energy": 102
+    },
+    {
+      "id": 32,
+      "role": 0,
+      "price": 64,
+      "quantity": 23,
+      "in_coin": 4360,
+      "in_energy": 128
+    },
+    {
+      "id": 33,
+      "role": 0,
+      "price": 68,
+      "quantity": 21,
+      "in_coin": 3743,
+      "in_energy": 137
+    },
+    {
+      "id": 34,
+      "role": 0,
+      "price": 63,
+      "quantity": 16,
+      "in_coin": 3008,
+      "in_energy": 85
+    },
+    {
+      "id": 35,
+      "role": 0,
+      "price": 60,
+      "quantity": 15,
+      "in_coin": 2582,
+      "in_energy": 133
+    },
+    {
+      "id": 36,
+      "role": 0,
+      "price": 60,
+      "quantity": 13,
+      "in_coin": 3001,
+      "in_energy": 127
+    },
+    {
+      "id": 37,
+      "role": 0,
+      "price": 67,
+      "quantity": 9,
+      "in_coin": 2486,
+      "in_energy": 159
+    },
+    {
+      "id": 38,
+      "role": 0,
+      "price": 71,
+      "quantity": 21,
+      "in_coin": 4029,
+      "in_energy": 154
+    },
+    {
+      "id": 39,
+      "role": 0,
+      "price": 55,
+      "quantity": 13,
+      "in_coin": 2112,
+      "in_energy": 175
+    },
+    {
+      "id": 40,
+      "role": 0,
+      "price": 43,
+      "quantity": 12,
+      "in_coin": 2155,
+      "in_energy": 174
+    },
+    {
+      "id": 41,
+      "role": 0,
+      "price": 54,
+      "quantity": 7,
+      "in_coin": 1494,
+      "in_energy": 103
+    },
+    {
+      "id": 42,
+      "role": 0,
+      "price": 63,
+      "quantity": 19,
+      "in_coin": 3802,
+      "in_energy": 173
+    },
+    {
+      "id": 43,
+      "role": 0,
+      "price": 77,
+      "quantity": 20,
+      "in_coin": 3754,
+      "in_energy": 82
+    },
+    {
+      "id": 44,
+      "role": 0,
+      "price": 60,
+      "quantity": 9,
+      "in_coin": 1940,
+      "in_energy": 100
+    },
+    {
+      "id": 45,
+      "role": 0,
+      "price": 48,
+      "quantity": 9,
+      "in_coin": 1994,
+      "in_energy": 164
+    },
+    {
+      "id": 46,
+      "role": 0,
+      "price": 60,
+      "quantity": 17,
+      "in_coin": 3073,
+      "in_energy": 171
+    },
+    {
+      "id": 47,
+      "role": 0,
+      "price": 43,
+      "quantity": 5,
+      "in_coin": 1269,
+      "in_energy": 154
+    },
+    {
+      "id": 48,
+      "role": 0,
+      "price": 50,
+      "quantity": 16,
+      "in_coin": 2969,
+      "in_energy": 142
+    },
+    {
+      "id": 49,
+      "role": 0,
+      "price": 45,
+      "quantity": 13,
+      "in_coin": 2360,
+      "in_energy": 95
+    },
+    {
+      "id": 50,
+      "role": 0,
+      "price": 53,
+      "quantity": 20,
+      "in_coin": 3208,
+      "in_energy": 125
+    },
+    {
+      "id": 51,
+      "role": 0,
+      "price": 46,
+      "quantity": 5,
+      "in_coin": 1271,
+      "in_energy": 102
+    },
+    {
+      "id": 52,
+      "role": 0,
+      "price": 59,
+      "quantity": 22,
+      "in_coin": 4019,
+      "in_energy": 171
+    },
+    {
+      "id": 53,
+      "role": 0,
+      "price": 60,
+      "quantity": 25,
+      "in_coin": 3947,
+      "in_energy": 157
+    },
+    {
+      "id": 54,
+      "role": 0,
+      "price": 75,
+      "quantity": 10,
+      "in_coin": 2413,
+      "in_energy": 97
+    },
+    {
+      "id": 55,
+      "role": 0,
+      "price": 68,
+      "quantity": 24,
+      "in_coin": 4035,
+      "in_energy": 97
+    },
+    {
+      "id": 56,
+      "role": 0,
+      "price": 47,
+      "quantity": 19,
+      "in_coin": 2407,
+      "in_energy": 167
+    },
+    {
+      "id": 57,
+      "role": 0,
+      "price": 61,
+      "quantity": 8,
+      "in_coin": 2120,
+      "in_energy": 106
+    },
+    {
+      "id": 58,
+      "role": 0,
+      "price": 50,
+      "quantity": 13,
+      "in_coin": 1897,
+      "in_energy": 150
+    },
+    {
+      "id": 59,
+      "role": 0,
+      "price": 64,
+      "quantity": 16,
+      "in_coin": 3130,
+      "in_energy": 129
+    },
+    {
+      "id": 60,
+      "role": 0,
+      "price": 63,
+      "quantity": 8,
+      "in_coin": 2347,
+      "in_energy": 180
+    },
+    {
+      "id": 61,
+      "role": 0,
+      "price": 50,
+      "quantity": 20,
+      "in_coin": 3240,
+      "in_energy": 150
+    },
+    {
+      "id": 62,
+      "role": 0,
+      "price": 51,
+      "quantity": 15,
+      "in_coin": 2558,
+      "in_energy": 180
+    },
+    {
+      "id": 63,
+      "role": 0,
+      "price": 73,
+      "quantity": 16,
+      "in_coin": 2969,
+      "in_energy": 148
+    },
+    {
+      "id": 64,
+      "role": 0,
+      "price": 44,
+      "quantity": 9,
+      "in_coin": 1319,
+      "in_energy": 178
+    },
+    {
+      "id": 65,
+      "role": 0,
+      "price": 49,
+      "quantity": 19,
+      "in_coin": 2794,
+      "in_energy": 146
+    },
+    {
+      "id": 66,
+      "role": 0,
+      "price": 43,
+      "quantity": 7,
+      "in_coin": 2038,
+      "in_energy": 157
+    },
+    {
+      "id": 67,
+      "role": 0,
+      "price": 55,
+      "quantity": 8,
+      "in_coin": 2149,
+      "in_energy": 124
+    },
+    {
+      "id": 68,
+      "role": 0,
+      "price": 76,
+      "quantity": 10,
+      "in_coin": 2929,
+      "in_energy": 92
+    },
+    {
+      "id": 69,
+      "role": 0,
+      "price": 76,
+      "quantity": 12,
+      "in_coin": 2966,
+      "in_energy": 156
+    },
+    {
+      "id": 70,
+      "role": 1,
+      "price": 48,
+      "quantity": 5,
+      "in_coin": 2944,
+      "in_energy": 135
+    },
+    {
+      "id": 71,
+      "role": 1,
+      "price": 52,
+      "quantity": 5,
+      "in_coin": 2751,
+      "in_energy": 94
+    },
+    {
+      "id": 72,
+      "role": 1,
+      "price": 57,
+      "quantity": 5,
+      "in_coin": 1214,
+      "in_energy": 179
+    },
+    {
+      "id": 73,
+      "role": 1,
+      "price": 57,
+      "quantity": 5,
+      "in_coin": 2414,
+      "in_energy": 161
+    },
+    {
+      "id": 74,
+      "role": 1,
+      "price": 50,
+      "quantity": 5,
+      "in_coin": 1682,
+      "in_energy": 148
+    },
+    {
+      "id": 75,
+      "role": 1,
+      "price": 42,
+      "quantity": 5,
+      "in_coin": 2280,
+      "in_energy": 154
+    },
+    {
+      "id": 76,
+      "role": 1,
+      "price": 41,
+      "quantity": 5,
+      "in_coin": 2246,
+      "in_energy": 167
+    },
+    {
+      "id": 77,
+      "role": 1,
+      "price": 38,
+      "quantity": 5,
+      "in_coin": 1031,
+      "in_energy": 192
+    },
+    {
+      "id": 78,
+      "role": 1,
+      "price": 47,
+      "quantity": 5,
+      "in_coin": 2606,
+      "in_energy": 99
+    },
+    {
+      "id": 79,
+      "role": 1,
+      "price": 47,
+      "quantity": 5,
+      "in_coin": 1771,
+      "in_energy": 149
+    },
+    {
+      "id": 80,
+      "role": 1,
+      "price": 39,
+      "quantity": 7,
+      "in_coin": 2842,
+      "in_energy": 138
+    },
+    {
+      "id": 81,
+      "role": 1,
+      "price": 48,
+      "quantity": 14,
+      "in_coin": 1553,
+      "in_energy": 161
+    },
+    {
+      "id": 82,
+      "role": 1,
+      "price": 48,
+      "quantity": 12,
+      "in_coin": 1607,
+      "in_energy": 108
+    },
+    {
+      "id": 83,
+      "role": 1,
+      "price": 49,
+      "quantity": 19,
+      "in_coin": 2551,
+      "in_energy": 135
+    },
+    {
+      "id": 84,
+      "role": 1,
+      "price": 54,
+      "quantity": 25,
+      "in_coin": 2368,
+      "in_energy": 135
+    },
+    {
+      "id": 85,
+      "role": 1,
+      "price": 39,
+      "quantity": 12,
+      "in_coin": 2289,
+      "in_energy": 136
+    },
+    {
+      "id": 86,
+      "role": 1,
+      "price": 51,
+      "quantity": 18,
+      "in_coin": 2647,
+      "in_energy": 139
+    },
+    {
+      "id": 87,
+      "role": 1,
+      "price": 50,
+      "quantity": 24,
+      "in_coin": 2059,
+      "in_energy": 160
+    },
+    {
+      "id": 88,
+      "role": 1,
+      "price": 53,
+      "quantity": 14,
+      "in_coin": 1077,
+      "in_energy": 164
+    },
+    {
+      "id": 89,
+      "role": 1,
+      "price": 57,
+      "quantity": 22,
+      "in_coin": 1827,
+      "in_energy": 120
+    },
+    {
+      "id": 90,
+      "role": 1,
+      "price": 46,
+      "quantity": 20,
+      "in_coin": 1434,
+      "in_energy": 146
+    },
+    {
+      "id": 91,
+      "role": 1,
+      "price": 49,
+      "quantity": 16,
+      "in_coin": 2875,
+      "in_energy": 111
+    },
+    {
+      "id": 92,
+      "role": 1,
+      "price": 51,
+      "quantity": 10,
+      "in_coin": 1307,
+      "in_energy": 156
+    },
+    {
+      "id": 93,
+      "role": 1,
+      "price": 45,
+      "quantity": 14,
+      "in_coin": 2107,
+      "in_energy": 161
+    },
+    {
+      "id": 94,
+      "role": 1,
+      "price": 39,
+      "quantity": 16,
+      "in_coin": 1626,
+      "in_energy": 144
+    },
+    {
+      "id": 95,
+      "role": 1,
+      "price": 51,
+      "quantity": 17,
+      "in_coin": 2753,
+      "in_energy": 95
+    },
+    {
+      "id": 96,
+      "role": 1,
+      "price": 48,
+      "quantity": 21,
+      "in_coin": 1251,
+      "in_energy": 174
+    },
+    {
+      "id": 97,
+      "role": 1,
+      "price": 38,
+      "quantity": 21,
+      "in_coin": 1935,
+      "in_energy": 98
+    },
+    {
+      "id": 98,
+      "role": 1,
+      "price": 42,
+      "quantity": 24,
+      "in_coin": 1325,
+      "in_energy": 174
+    },
+    {
+      "id": 99,
+      "role": 1,
+      "price": 40,
+      "quantity": 8,
+      "in_coin": 2509,
+      "in_energy": 164
+    },
+    {
+      "id": 100,
+      "role": 1,
+      "price": 54,
+      "quantity": 16,
+      "in_coin": 1578,
+      "in_energy": 87
+    },
+    {
+      "id": 101,
+      "role": 1,
+      "price": 46,
+      "quantity": 18,
+      "in_coin": 1414,
+      "in_energy": 172
+    },
+    {
+      "id": 102,
+      "role": 1,
+      "price": 51,
+      "quantity": 25,
+      "in_coin": 1590,
+      "in_energy": 188
+    },
+    {
+      "id": 103,
+      "role": 1,
+      "price": 50,
+      "quantity": 15,
+      "in_coin": 1374,
+      "in_energy": 118
+    },
+    {
+      "id": 104,
+      "role": 1,
+      "price": 57,
+      "quantity": 21,
+      "in_coin": 2932,
+      "in_energy": 163
+    },
+    {
+      "id": 105,
+      "role": 1,
+      "price": 73,
+      "quantity": 11,
+      "in_coin": 1778,
+      "in_energy": 130
+    },
+    {
+      "id": 106,
+      "role": 1,
+      "price": 68,
+      "quantity": 5,
+      "in_coin": 1385,
+      "in_energy": 73
+    },
+    {
+      "id": 107,
+      "role": 1,
+      "price": 52,
+      "quantity": 17,
+      "in_coin": 1604,
+      "in_energy": 139
+    },
+    {
+      "id": 108,
+      "role": 1,
+      "price": 61,
+      "quantity": 9,
+      "in_coin": 1146,
+      "in_energy": 157
+    },
+    {
+      "id": 109,
+      "role": 1,
+      "price": 39,
+      "quantity": 16,
+      "in_coin": 1143,
+      "in_energy": 94
+    },
+    {
+      "id": 110,
+      "role": 1,
+      "price": 40,
+      "quantity": 18,
+      "in_coin": 1179,
+      "in_energy": 184
+    },
+    {
+      "id": 111,
+      "role": 1,
+      "price": 56,
+      "quantity": 8,
+      "in_coin": 1183,
+      "in_energy": 104
+    },
+    {
+      "id": 112,
+      "role": 1,
+      "price": 64,
+      "quantity": 14,
+      "in_coin": 2058,
+      "in_energy": 118
+    },
+    {
+      "id": 113,
+      "role": 1,
+      "price": 70,
+      "quantity": 20,
+      "in_coin": 1119,
+      "in_energy": 115
+    },
+    {
+      "id": 114,
+      "role": 1,
+      "price": 66,
+      "quantity": 10,
+      "in_coin": 2206,
+      "in_energy": 122
+    },
+    {
+      "id": 115,
+      "role": 1,
+      "price": 45,
+      "quantity": 24,
+      "in_coin": 1518,
+      "in_energy": 185
+    },
+    {
+      "id": 116,
+      "role": 1,
+      "price": 41,
+      "quantity": 10,
+      "in_coin": 1124,
+      "in_energy": 125
+    },
+    {
+      "id": 117,
+      "role": 1,
+      "price": 48,
+      "quantity": 18,
+      "in_coin": 1145,
+      "in_energy": 159
+    },
+    {
+      "id": 118,
+      "role": 1,
+      "price": 67,
+      "quantity": 17,
+      "in_coin": 2755,
+      "in_energy": 89
+    },
+    {
+      "id": 119,
+      "role": 1,
+      "price": 62,
+      "quantity": 15,
+      "in_coin": 1437,
+      "in_energy": 101
+    },
+    {
+      "id": 120,
+      "role": 1,
+      "price": 51,
+      "quantity": 23,
+      "in_coin": 2160,
+      "in_energy": 121
+    },
+    {
+      "id": 121,
+      "role": 1,
+      "price": 40,
+      "quantity": 25,
+      "in_coin": 2936,
+      "in_energy": 107
+    },
+    {
+      "id": 122,
+      "role": 1,
+      "price": 49,
+      "quantity": 19,
+      "in_coin": 1655,
+      "in_energy": 188
+    },
+    {
+      "id": 123,
+      "role": 1,
+      "price": 65,
+      "quantity": 18,
+      "in_coin": 1972,
+      "in_energy": 175
+    },
+    {
+      "id": 124,
+      "role": 1,
+      "price": 50,
+      "quantity": 23,
+      "in_coin": 1186,
+      "in_energy": 189
+    },
+    {
+      "id": 125,
+      "role": 1,
+      "price": 59,
+      "quantity": 7,
+      "in_coin": 1060,
+      "in_energy": 100
+    },
+    {
+      "id": 126,
+      "role": 1,
+      "price": 68,
+      "quantity": 12,
+      "in_coin": 2908,
+      "in_energy": 134
+    },
+    {
+      "id": 127,
+      "role": 1,
+      "price": 52,
+      "quantity": 24,
+      "in_coin": 2937,
+      "in_energy": 166
+    },
+    {
+      "id": 128,
+      "role": 1,
+      "price": 42,
+      "quantity": 20,
+      "in_coin": 1394,
+      "in_energy": 133
+    },
+    {
+      "id": 129,
+      "role": 1,
+      "price": 69,
+      "quantity": 12,
+      "in_coin": 2276,
+      "in_energy": 144
+    },
+    {
+      "id": 130,
+      "role": 1,
+      "price": 41,
+      "quantity": 14,
+      "in_coin": 2502,
+      "in_energy": 121
+    },
+    {
+      "id": 131,
+      "role": 1,
+      "price": 52,
+      "quantity": 17,
+      "in_coin": 2037,
+      "in_energy": 118
+    },
+    {
+      "id": 132,
+      "role": 1,
+      "price": 39,
+      "quantity": 17,
+      "in_coin": 1491,
+      "in_energy": 90
+    },
+    {
+      "id": 133,
+      "role": 1,
+      "price": 53,
+      "quantity": 22,
+      "in_coin": 1359,
+      "in_energy": 103
+    },
+    {
+      "id": 134,
+      "role": 1,
+      "price": 54,
+      "quantity": 16,
+      "in_coin": 2693,
+      "in_energy": 82
+    },
+    {
+      "id": 135,
+      "role": 1,
+      "price": 47,
+      "quantity": 20,
+      "in_coin": 1863,
+      "in_energy": 125
+    },
+    {
+      "id": 136,
+      "role": 1,
+      "price": 48,
+      "quantity": 20,
+      "in_coin": 2548,
+      "in_energy": 181
+    },
+    {
+      "id": 137,
+      "role": 1,
+      "price": 55,
+      "quantity": 17,
+      "in_coin": 1405,
+      "in_energy": 124
+    },
+    {
+      "id": 138,
+      "role": 1,
+      "price": 48,
+      "quantity": 21,
+      "in_coin": 1306,
+      "in_energy": 131
+    },
+    {
+      "id": 139,
+      "role": 1,
+      "price": 68,
+      "quantity": 10,
+      "in_coin": 2422,
+      "in_energy": 113
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "scenario_name": "Auction Round 20",
+  "description": "20 participant double auction",
+  "num_participants": 20,
+  "participants": [
+    {
+      "id": 0,
+      "role": 0,
+      "price": 57,
+      "quantity": 5,
+      "in_coin": 3353,
+      "in_energy": 148
+    },
+    {
+      "id": 1,
+      "role": 0,
+      "price": 65,
+      "quantity": 25,
+      "in_coin": 3812,
+      "in_energy": 159
+    },
+    {
+      "id": 2,
+      "role": 0,
+      "price": 58,
+      "quantity": 18,
+      "in_coin": 2964,
+      "in_energy": 146
+    },
+    {
+      "id": 3,
+      "role": 0,
+      "price": 66,
+      "quantity": 12,
+      "in_coin": 2422,
+      "in_energy": 171
+    },
+    {
+      "id": 4,
+      "role": 0,
+      "price": 53,
+      "quantity": 13,
+      "in_coin": 2546,
+      "in_energy": 138
+    },
+    {
+      "id": 5,
+      "role": 0,
+      "price": 40,
+      "quantity": 13,
+      "in_coin": 1982,
+      "in_energy": 127
+    },
+    {
+      "id": 6,
+      "role": 0,
+      "price": 33,
+      "quantity": 6,
+      "in_coin": 1200,
+      "in_energy": 88
+    },
+    {
+      "id": 7,
+      "role": 0,
+      "price": 34,
+      "quantity": 20,
+      "in_coin": 2174,
+      "in_energy": 144
+    },
+    {
+      "id": 8,
+      "role": 0,
+      "price": 48,
+      "quantity": 19,
+      "in_coin": 3009,
+      "in_energy": 106
+    },
+    {
+      "id": 9,
+      "role": 0,
+      "price": 42,
+      "quantity": 8,
+      "in_coin": 1543,
+      "in_energy": 95
+    },
+    {
+      "id": 10,
+      "role": 1,
+      "price": 31,
+      "quantity": 15,
+      "in_coin": 1859,
+      "in_energy": 91
+    },
+    {
+      "id": 11,
+      "role": 1,
+      "price": 34,
+      "quantity": 13,
+      "in_coin": 2538,
+      "in_energy": 132
+    },
+    {
+      "id": 12,
+      "role": 1,
+      "price": 38,
+      "quantity": 25,
+      "in_coin": 2339,
+      "in_energy": 119
+    },
+    {
+      "id": 13,
+      "role": 1,
+      "price": 37,
+      "quantity": 25,
+      "in_coin": 1478,
+      "in_energy": 170
+    },
+    {
+      "id": 14,
+      "role": 1,
+      "price": 40,
+      "quantity": 14,
+      "in_coin": 2586,
+      "in_energy": 137
+    },
+    {
+      "id": 15,
+      "role": 1,
+      "price": 60,
+      "quantity": 19,
+      "in_coin": 2745,
+      "in_energy": 137
+    },
+    {
+      "id": 16,
+      "role": 1,
+      "price": 55,
+      "quantity": 6,
+      "in_coin": 1761,
+      "in_energy": 74
+    },
+    {
+      "id": 17,
+      "role": 1,
+      "price": 60,
+      "quantity": 19,
+      "in_coin": 2710,
+      "in_energy": 112
+    },
+    {
+      "id": 18,
+      "role": 1,
+      "price": 61,
+      "quantity": 6,
+      "in_coin": 1813,
+      "in_energy": 151
+    },
+    {
+      "id": 19,
+      "role": 1,
+      "price": 59,
+      "quantity": 17,
+      "in_coin": 2324,
+      "in_energy": 120
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "scenario_name": "Auction Round 10",
+  "description": "10 participant double auction",
+  "num_participants": 10,
+  "participants": [
+    {
+      "id": 0,
+      "role": 0,
+      "price": 70,
+      "quantity": 5,
+      "in_coin": 2860,
+      "in_energy": 94
+    },
+    {
+      "id": 1,
+      "role": 0,
+      "price": 80,
+      "quantity": 5,
+      "in_coin": 2847,
+      "in_energy": 156
+    },
+    {
+      "id": 2,
+      "role": 0,
+      "price": 84,
+      "quantity": 9,
+      "in_coin": 4681,
+      "in_energy": 115
+    },
+    {
+      "id": 3,
+      "role": 0,
+      "price": 63,
+      "quantity": 5,
+      "in_coin": 1495,
+      "in_energy": 143
+    },
+    {
+      "id": 4,
+      "role": 0,
+      "price": 70,
+      "quantity": 20,
+      "in_coin": 3400,
+      "in_energy": 111
+    },
+    {
+      "id": 5,
+      "role": 1,
+      "price": 57,
+      "quantity": 9,
+      "in_coin": 1367,
+      "in_energy": 129
+    },
+    {
+      "id": 6,
+      "role": 1,
+      "price": 50,
+      "quantity": 21,
+      "in_coin": 1387,
+      "in_energy": 148
+    },
+    {
+      "id": 7,
+      "role": 1,
+      "price": 78,
+      "quantity": 17,
+      "in_coin": 2445,
+      "in_energy": 113
+    },
+    {
+      "id": 8,
+      "role": 1,
+      "price": 80,
+      "quantity": 15,
+      "in_coin": 2512,
+      "in_energy": 160
+    },
+    {
+      "id": 9,
+      "role": 1,
+      "price": 51,
+      "quantity": 9,
+      "in_coin": 2220,
+      "in_energy": 94
+    }
+  ]
+}
